@@ -1,0 +1,27 @@
+# Gradle & Android build outputs
+.gradle/
+build/
+app/build/
+captures/
+
+# Local & machine-specific files
+local.properties
+*.iml
+.idea/
+
+# Android packages & signing keys
+*.apk
+*.aab
+*.ap_
+*.dex
+*.keystore
+*.jks
+
+# Temporary & unrelated local artifacts
+.tmp/
+*.zip
+package-lock.json
+
+# OS files
+.DS_Store
+Thumbs.db
